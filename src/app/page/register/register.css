@@ -1,0 +1,45 @@
+.login-bg {
+  background: url('https://png.pngtree.com/background/20230618/original/pngtree-cartoon-style-3d-render-of-calculator-and-math-symbols-on-background-picture-image_3758330.jpg') center/cover no-repeat
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.left-section {
+  background: linear-gradient(135deg, #9491a7, #ffeff5);
+  color: white;
+  padding: 60px 40px;
+}
+
+.right-section {
+  padding: 50px 40px;
+}
+
+.form-control {
+  border-radius: 30px;
+  padding-left: 40px;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #aaa;
+}
+
+.btn-login {
+  background: linear-gradient(135deg, #504b4d, #545263);
+  border-radius: 30px;
+  color: white;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-login:hover {
+  opacity: 0.9;
+}

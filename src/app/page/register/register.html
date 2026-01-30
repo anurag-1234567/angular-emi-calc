@@ -1,0 +1,66 @@
+<div class="container-fluid login-bg">
+    <div class="row justify-content-center align-items-center min-vh-100">
+        <div class="col-lg-9 col-md-10">
+            <div class="row login-card">
+
+                <!-- Left Section -->
+                <div class="col-md-6 d-none d-md-flex left-section align-items-center">
+                    <div>
+                        <h2>Welcome to website</h2>
+                        <p>
+                            Welcome back! Register to calculate your EMI and make smarter financial decisions.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Section -->
+                <div class="col-md-6 right-section">
+                    <h5 class="text-center mb-4 text-uppercase text-primary">Register here!</h5>
+
+                    <form>
+                        <!-- username -->
+                        <div class="mb-3 position-relative">
+                            <input type="text" [(ngModel)]="user.username" class="form-control"
+                                placeholder="Enter the username" name="username" required />
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3 position-relative">
+                            <input type="email" [(ngModel)]="user.email" class="form-control"
+                                placeholder="Enter the email" name="email" required />
+                        </div>
+
+                        <!-- Password -->
+                        <div class="mb-3 position-relative">
+                            <input type="text" [(ngModel)]="user.password" class="form-control"
+                                placeholder="Enter the password" name="password" required />
+                        </div>
+
+                        <!-- Confirm Password -->
+                        <div class="mb-3 position-relative">
+                            <input type="text" class="form-control" placeholder="Enter the Confirm password"
+                                name="password" required />
+                        </div>
+
+                        <!-- Register -->
+                        <div class="d-flex justify-content-between mb-3">
+                            <h6 style="margin-left: 150px;">Already a user?<a href="login"
+                                    class="small text-decoration-none"> Login</a></h6>
+                        </div>
+
+                        <div class="d-grid">
+                            @if (isStatus) {
+                            <button (click)="register()" class="btn btn-login bg-success text-white text-uppercase">
+                                Register
+                            </button>
+                            }
+
+                        </div>
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

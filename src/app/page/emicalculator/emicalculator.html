@@ -1,0 +1,50 @@
+<app-header></app-header>
+
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+  <div class="card calculator-card p-4">
+
+    <h5 class="fw-bold text-center">EMI Calculator</h5>
+    <p class="text-muted small text-center">Calculate your simple interest Easily</p>
+
+    <!-- Result Box -->
+    <div class="result-box text-center my-3">
+      <h3 class="fw-bold mb-1 text-light">₹ {{ emi | number }}</h3>
+      <p class="text-light">Simple Interest</p>
+    </div>
+
+    <!-- Principal -->
+    <input
+      type="number"
+      class="form-control mb-3"
+      placeholder="Enter the amount"
+      [(ngModel)]="amount"
+    />
+
+    <!-- Rate -->
+    <input
+      type="number"
+      class="form-control mb-3"
+      placeholder="Enter the interest"
+      [(ngModel)]="interest"
+    />
+
+    <!-- Time -->
+    <input
+      type="number"
+      class="form-control mb-4 border-primary"
+      placeholder="Enter the Time period"
+      [(ngModel)]="time"
+    />
+
+    <!-- Buttons -->
+    <div class="d-flex gap-2">
+      <button class="btn btn-dark w-50" (click)="calculate()">
+        Calculate
+      </button>
+      <button class="btn btn-secondary w-50" (click)="reset()">
+        Reset
+      </button>
+    </div>
+
+  </div>
+</div>

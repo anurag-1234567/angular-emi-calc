@@ -1,0 +1,11 @@
+.calculator-card {
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.result-box {
+  background: #5075f1;
+  padding: 20px;
+  border-radius: 6px;
+}

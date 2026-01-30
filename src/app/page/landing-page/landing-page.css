@@ -1,0 +1,16 @@
+.hero-section {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url('https://png.pngtree.com/background/20230618/original/pngtree-cartoon-style-3d-render-of-calculator-and-math-symbols-on-background-picture-image_3758330.jpg') center/cover no-repeat;
+}
+
+.hero-section h1 {
+  letter-spacing: 1px;
+}
+
+.hero-section p {
+  font-size: 1.25rem;
+}

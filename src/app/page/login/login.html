@@ -1,0 +1,54 @@
+<div class="container-fluid login-bg">
+    <div class="row justify-content-center align-items-center min-vh-100">
+        <div class="col-lg-9 col-md-10">
+            <div class="row login-card">
+
+                <!-- Left Section -->
+                <div class="col-md-6 d-none d-md-flex left-section align-items-center">
+                    <div>
+                        <h2>Welcome to website</h2>
+                        <p>
+                            Welcome back! Login to calculate your EMI and make smarter financial decisions.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Section -->
+                <div class="col-md-6 right-section">
+                    <h5 class="text-center mb-4 text-uppercase text-primary">Login here!</h5>
+
+                    <form>
+                        <!-- Email -->
+                        <div class="mb-3 position-relative">
+                            <input type="email" [(ngModel)]="email" name="email" class="form-control"
+                                placeholder="Email" name="email" required />
+                        </div>
+
+                        <!-- Password -->
+                        <div class="mb-3 position-relative">
+                            <input type="text" [(ngModel)]="password" name="password" class="form-control"
+                                placeholder="Password" name="password" required />
+                        </div>
+
+                        <!-- Register -->
+                        <div class="d-flex justify-content-between mb-3">
+                            <h6 style="margin-left: 150px;">Are you a new user?<a href="register"
+                                    class="small text-decoration-none"> Register</a></h6>
+                        </div>
+
+                        <div class="d-grid">
+                            @if (isStatus) {
+                            <button (click)="login()" class="btn btn-login bg-success text-white">
+                                LOGIN
+                            </button>
+                            }
+
+                        </div>
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
